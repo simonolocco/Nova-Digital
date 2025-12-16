@@ -118,8 +118,8 @@ const CTA = () => {
                             <div style={{ marginBottom: '0.25rem', fontWeight: 500, color: 'var(--color-text-primary)' }}>
                                 Email
                             </div>
-                            <a href="mailto:hello@agency.com" style={{ color: 'inherit', textDecoration: 'none' }}>
-                                hello@agency.com
+                            <a href="mailto:hola@novadigital.com" style={{ color: 'inherit', textDecoration: 'none' }}>
+                                hola@novadigital.com
                             </a>
                         </div>
                         <div>
@@ -127,7 +127,7 @@ const CTA = () => {
                                 Teléfono
                             </div>
                             <a href="tel:+1234567890" style={{ color: 'inherit', textDecoration: 'none' }}>
-                                +1 (234) 567-890
+                                +54 (11) 1234-5678
                             </a>
                         </div>
                     </motion.div>

@@ -185,7 +185,7 @@ const Footer = () => {
                         fontSize: '0.85rem',
                         margin: 0,
                     }}>
-                        © 2024 Nexus Motors. Todos los derechos reservados.
+                        © 2025 Nova Digital. Todos los derechos reservados.
                     </p>
 
                     {/* Social Links */}
